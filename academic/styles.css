@@ -1,0 +1,323 @@
+/* samsonalva.com academic site styles */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 16px;
+  line-height: 1.65;
+  color: #222;
+  background: #fff;
+}
+
+/* ── Layout ── */
+
+.container {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ── Header / Nav ── */
+
+header {
+  border-bottom: 1px solid #ccc;
+  padding: 18px 0 0;
+}
+
+header .site-title {
+  font-size: 1.5rem;
+  font-weight: normal;
+  letter-spacing: 0.01em;
+  margin-bottom: 12px;
+}
+
+header .site-title a {
+  color: #222;
+  text-decoration: none;
+}
+
+header .site-title a:hover {
+  color: #003399;
+}
+
+nav {
+  display: flex;
+  gap: 0;
+}
+
+nav a {
+  display: inline-block;
+  padding: 8px 18px 10px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.88rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #444;
+  text-decoration: none;
+  border-bottom: 3px solid transparent;
+}
+
+nav a:hover,
+nav a.active {
+  color: #003399;
+  border-bottom-color: #003399;
+}
+
+/* ── Main content ── */
+
+main {
+  padding: 36px 0 60px;
+}
+
+/* ── Home page layout ── */
+
+.home-grid {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 36px;
+  align-items: start;
+}
+
+.home-photo img {
+  width: 200px;
+  height: auto;
+  display: block;
+}
+
+.home-photo .photo-placeholder {
+  width: 200px;
+  height: 240px;
+  background: #e8e8e8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #999;
+  font-family: Arial, sans-serif;
+  font-size: 0.8rem;
+  text-align: center;
+  border: 1px solid #ddd;
+}
+
+.home-bio h1 {
+  font-size: 1.75rem;
+  font-weight: normal;
+  margin-bottom: 4px;
+}
+
+.home-bio .position {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.9rem;
+  color: #555;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+.home-bio .position a {
+  color: #003399;
+  text-decoration: none;
+}
+
+.home-bio .position a:hover {
+  text-decoration: underline;
+}
+
+.home-bio p {
+  margin-bottom: 14px;
+  font-size: 0.97rem;
+}
+
+.contact-block {
+  margin-top: 22px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.875rem;
+  color: #444;
+  line-height: 1.8;
+}
+
+.contact-block a {
+  color: #003399;
+  text-decoration: none;
+}
+
+.contact-block a:hover {
+  text-decoration: underline;
+}
+
+/* ── Section pages (research, teaching) ── */
+
+.page-title {
+  font-size: 1.3rem;
+  font-weight: normal;
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 8px;
+  margin-bottom: 28px;
+  font-family: Arial, Helvetica, sans-serif;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: #333;
+}
+
+/* ── Paper list ── */
+
+.section-heading {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #888;
+  margin: 32px 0 16px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid #eee;
+}
+
+.paper-list {
+  list-style: none;
+}
+
+.paper-list li {
+  margin-bottom: 26px;
+  padding-left: 0;
+}
+
+.paper-title {
+  font-style: italic;
+  color: #003399;
+  font-size: 1rem;
+  display: inline;
+}
+
+.paper-title a {
+  color: #003399;
+  text-decoration: none;
+}
+
+.paper-title a:hover {
+  text-decoration: underline;
+}
+
+.paper-meta {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.875rem;
+  color: #555;
+  margin-top: 3px;
+}
+
+.paper-abstract {
+  font-size: 0.9rem;
+  color: #444;
+  margin-top: 6px;
+  line-height: 1.6;
+}
+
+.abstract-toggle {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.8rem;
+  color: #888;
+  cursor: pointer;
+  border: none;
+  background: none;
+  padding: 0;
+  margin-top: 4px;
+  display: inline-block;
+}
+
+.abstract-toggle:hover {
+  color: #003399;
+}
+
+.abstract-text {
+  display: none;
+  margin-top: 8px;
+  padding: 10px 14px;
+  background: #f8f8f8;
+  border-left: 3px solid #ddd;
+  font-size: 0.9rem;
+  color: #444;
+  line-height: 1.65;
+}
+
+.abstract-text.open {
+  display: block;
+}
+
+/* ── Teaching ── */
+
+.course-list {
+  list-style: none;
+}
+
+.course-list li {
+  margin-bottom: 24px;
+}
+
+.course-code {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.8rem;
+  color: #888;
+  letter-spacing: 0.04em;
+}
+
+.course-name {
+  font-size: 1rem;
+  font-weight: bold;
+  color: #222;
+  margin-bottom: 2px;
+}
+
+.course-name a {
+  color: #003399;
+  text-decoration: none;
+}
+
+.course-name a:hover {
+  text-decoration: underline;
+}
+
+.course-desc {
+  font-size: 0.9rem;
+  color: #555;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.55;
+}
+
+/* ── Footer ── */
+
+footer {
+  border-top: 1px solid #ddd;
+  padding: 20px 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.8rem;
+  color: #aaa;
+  text-align: center;
+}
+
+footer a {
+  color: #888;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* ── Responsive ── */
+
+@media (max-width: 620px) {
+  .home-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .home-photo {
+    display: none;
+  }
+
+  nav a {
+    padding: 8px 10px 10px;
+    font-size: 0.8rem;
+  }
+}
